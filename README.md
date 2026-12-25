@@ -40,8 +40,7 @@ flowchart TD
 | `app/tools.py` | Five read-only tools and the evidence record |
 | `app/guardrails.py` | Emergency rule and answer checks |
 | `app/agent.py` | Agent, prompt, limits, model fallback |
-| `streamlit_app.py` | Streamlit interface (the deployed app) |
-| `app/main.py`, `static/` | Alternative HTML interface and API |
+| `streamlit_app.py` | Streamlit interface |
 | `evaluation/` | Test cases, results, full tool traces in `runs/` |
 
 ## Design decisions

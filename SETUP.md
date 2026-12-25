@@ -18,8 +18,6 @@ Copy-Item .env.example .env      # then put your Gemini key in .env
 
 Open http://localhost:8501. The first start downloads two small retrieval models, which can take a few minutes. Get a Gemini key from https://aistudio.google.com/apikey.
 
-There is also a custom HTML interface over the same agent: `.\.venv\Scripts\python -m uvicorn app.main:app --port 8000`, then open http://localhost:8000.
-
 ## Deploy on Streamlit Community Cloud
 
 1. Sign in at https://share.streamlit.io with the GitHub account that owns the repository.
@@ -39,7 +37,6 @@ There is also a custom HTML interface over the same agent: `.\.venv\Scripts\pyth
 |---|---|---|
 | `GOOGLE_API_KEY` | Yes | Gemini key for the agent and image reading |
 | `LLM_MODELS` | No | Comma-separated models, tried in order |
-| `REQUESTS_PER_MINUTE` | No | Limit per visitor in the HTML interface, default 20 |
 
 ## Tests and evaluation
 

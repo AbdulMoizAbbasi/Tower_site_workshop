@@ -113,21 +113,6 @@ def test_tools_are_read_only_and_report_errors():
     assert "error" in tools["lookup_incidents"].invoke({"site_id": "LHR-045", "warning_code": "ZZZ"})
 
 
-def test_api_validation():
-    from fastapi.testclient import TestClient
-    from app.main import app
-    c = TestClient(app)  # no lifespan, so the retrieval models are not loaded
-    assert c.get("/api/health").json() == {"status": "ok"}
-    assert len(c.get("/api/meta").json()["sites"]) == 24
-    assert c.get("/api/sites/LHR-045").json()["incidents"][0]["incident_id"] == "INC-0003"
-    assert c.get("/api/sites/nope").status_code == 404
-    assert c.get("/api/images/PANEL-001").headers["content-type"] == "image/png"
-    assert c.get("/api/images/..%2F.env").status_code == 404
-    assert c.post("/api/upload", files={"file": ("a.png", b"junk")}).status_code == 400
-    assert c.post("/api/chat", json={"question": "hi", "site_id": "LHR-999"}).status_code == 400
-    assert c.post("/api/chat", json={"question": ""}).status_code == 422
-
-
 def test_citations_are_reduced_to_evidence_ids():
     text = "Hot [equipment_manual::EM-02::0]. Stop [Rule 6]. Both [EM-02, LOOKUP_SITE, TG-02] ."
     assert g.tidy_citations(text) == "Hot [EM-02]. Stop. Both [EM-02, TG-02]."

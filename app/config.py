@@ -10,7 +10,6 @@ load_dotenv(ROOT / ".env")
 
 KB_DIR = ROOT / "knowledge_base"
 DATA_DIR = ROOT / "data"
-STATIC_DIR = ROOT / "static"
 
 MODELS = [m.strip() for m in os.getenv(
     "LLM_MODELS", "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.5-flash"
@@ -29,8 +28,6 @@ def timeout_for(model: str) -> int:
 TOP_K = 5
 MAX_MODEL_CALLS = 8       # bounded execution per agent run
 MAX_TOOL_CALLS = 10
-MAX_UPLOAD_BYTES = 8 * 1024 * 1024
-REQUESTS_PER_MINUTE = int(os.getenv("REQUESTS_PER_MINUTE", "20"))
 
 
 def api_key() -> str:
