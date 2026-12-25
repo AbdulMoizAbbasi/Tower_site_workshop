@@ -1,0 +1,70 @@
+{
+  "type": "answer",
+  "answer": "On the NS-220 panel, the humidity reading is located in the humidity field, and the warning code appears in the warning display in the center of the panel [DIAG-002]. This reference diagram shows a reference layout and not the current state of a unit [TG-07].",
+  "status": "ok",
+  "citations": [
+    "DIAG-002",
+    "TG-07"
+  ],
+  "chunk_ids": [
+    "troubleshooting_guide::TG-07::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": null
+      }
+    ],
+    "incidents": [],
+    "images": [
+      {
+        "image_id": "DIAG-002",
+        "reading": {
+          "image_type": "reference_diagram",
+          "equipment_model": "NS-220",
+          "warning_codes": [],
+          "reading_label": "HUMIDITY",
+          "reading_value": "--",
+          "indicator": "yellow ADVISORY",
+          "reported_site": null,
+          "legible": true,
+          "layout": "The image is a reference diagram showing a panel with a model label at the top, a warning field and a humidity reading area in the center, and a status indicator at the bottom.",
+          "model_recognised": true
+        },
+        "category": "reference_diagram"
+      }
+    ],
+    "sites": [],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "find_reference_diagram",
+      "args": {
+        "equipment_model": "NS-220"
+      },
+      "result": "{\"artifacts\": [{\"artifact_id\": \"DIAG-002\", \"equipment_model\": \"NS-220\", \"description\": \"NS-220 panel layout showing model label, warning field, measured value and advisory indicator\"}], \"governing_rule\": {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}}",
+      "ms": 16
+    },
+    {
+      "tool": "analyze_panel_image",
+      "args": {
+        "image_id": "DIAG-002"
+      },
+      "result": "{\"image_id\": \"DIAG-002\", \"visible\": {\"image_type\": \"reference_diagram\", \"equipment_model\": \"NS-220\", \"warning_codes\": [], \"reading_label\": \"HUMIDITY\", \"reading_value\": \"--\", \"indicator\": \"yellow ADVISORY\", \"reported_site\": null, \"legible\": true, \"layout\": \"The image is a reference diagram showing a panel with a model label at the top, a warning field and a humidity reading area in the center, and a status indicator at the bottom.\", \"model_recognised\": true}, \"note\": \"Visible content at capture time only; not a live reading or a diagnosis.\"}",
+      "ms": 3718
+    }
+  ],
+  "seconds": 30.6,
+  "test_id": "T06",
+  "question": "Where on the NS-220 panel can I read the humidity and warning code?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

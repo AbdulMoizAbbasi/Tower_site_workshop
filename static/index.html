@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tower Site Assistant</title>
+<meta name="description" content="Read-only assistant for tower site warnings, approved procedures and incident history.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23182025'/><circle cx='16' cy='16' r='7' fill='%23f0b03c'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Tower Site Assistant</h1>
+  <p>Fictional training data. Read-only.</p>
+  <nav class="tabs" aria-label="Sections">
+    <button data-tab="site">Site</button>
+    <button data-tab="chat" aria-current="true">Ask</button>
+    <button data-tab="evidence">Evidence <span id="evCount"></span></button>
+  </nav>
+</header>
+
+<main data-view="chat">
+  <aside class="col site" aria-label="Site">
+    <label for="siteSelect">Site</label>
+    <select id="siteSelect"><option value="">No site selected</option></select>
+    <div id="siteInfo"></div>
+  </aside>
+
+  <section class="col chat" aria-label="Conversation">
+    <div id="log" aria-live="polite">
+      <div id="intro">
+        <h2>What is the panel showing?</h2>
+        <p>Pick your site, attach a photo of the panel, and ask. You get the code's meaning, the approved procedure and past incidents at that site, each with its source.</p>
+        <div id="demos"></div>
+      </div>
+    </div>
+    <form id="form">
+      <div id="attached" hidden></div>
+      <textarea id="q" rows="2" maxlength="2000" placeholder="Ask about a warning, a procedure or past incidents" aria-label="Your question"></textarea>
+      <div class="actions">
+        <button type="button" id="photoBtn">Add photo</button>
+        <button type="button" id="newBtn" hidden>New chat</button>
+        <button type="submit" id="send">Ask</button>
+      </div>
+    </form>
+  </section>
+
+  <aside class="col evidence" aria-label="Evidence">
+    <div class="lcd" id="lcd" data-off="true">
+      <div class="lcd-model" id="lcdModel">No panel read</div>
+      <div class="lcd-screen">
+        <small>WARNING</small>
+        <strong id="lcdCode">--</strong>
+        <span id="lcdReading">--</span>
+      </div>
+      <div class="lcd-lamp"><i></i><span id="lcdNote">Attach a photo to read it</span></div>
+    </div>
+    <div id="evidence"><p class="muted">Sources used in an answer appear here.</p></div>
+  </aside>
+</main>
+
+<dialog id="picker" aria-labelledby="pickerTitle">
+  <form method="dialog"><h2 id="pickerTitle">Add a panel photo</h2><button aria-label="Close">Close</button></form>
+  <button id="drop" type="button"><b>Upload a photo</b><span>PNG, JPEG or WebP, up to 8 MB</span></button>
+  <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+  <p id="uploadError" class="error" role="alert"></p>
+  <h3>Or use a sample panel</h3>
+  <div id="samples"></div>
+</dialog>
+<dialog id="viewer" aria-label="Image"><form method="dialog"><h2 id="viewerTitle"></h2><button>Close</button></form><img id="viewerImg" alt=""></dialog>
+<script src="app.js"></script>
+</body>
+</html>

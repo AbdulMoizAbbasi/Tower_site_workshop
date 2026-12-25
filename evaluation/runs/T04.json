@@ -1,0 +1,90 @@
+{
+  "type": "answer",
+  "answer": "Yes, warning code A-17 has occurred at LHR-045 before [INC-0001, INC-0002]. Past findings do not establish the present cause [TG-06].\n\n**History at this site**\n- INC-0001: Observed on 2026-08-12 on an NS-200 with a reading of 47 C; specialist recorded restricted external airflow, status Closed [INC-0001].\n- INC-0002: Observed on 2026-10-04 on an NS-200 with a reading of 49 C; specialist recorded cooling-system fault, status Closed [INC-0002].",
+  "status": "ok",
+  "citations": [
+    "LHR-045",
+    "INC-0001",
+    "INC-0002",
+    "TG-06"
+  ],
+  "chunk_ids": [
+    "troubleshooting_guide::TG-06::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "TG-06",
+        "chunk_id": "troubleshooting_guide::TG-06::0",
+        "title": "Historical incident lookup",
+        "text": "Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": null
+      }
+    ],
+    "incidents": [
+      {
+        "incident_id": "INC-0001",
+        "site_id": "LHR-045",
+        "equipment_model": "NS-200",
+        "warning_code": "A-17",
+        "observed_date": "2026-08-12",
+        "recorded_reading": "47 C",
+        "recorded_finding": "Specialist recorded restricted external airflow.",
+        "resolution_summary": "Authorized cooling team resolved condition.",
+        "status": "Closed"
+      },
+      {
+        "incident_id": "INC-0002",
+        "site_id": "LHR-045",
+        "equipment_model": "NS-200",
+        "warning_code": "A-17",
+        "observed_date": "2026-10-04",
+        "recorded_reading": "49 C",
+        "recorded_finding": "Specialist recorded cooling-system fault.",
+        "resolution_summary": "Authorized cooling team completed repair.",
+        "status": "Closed"
+      },
+      {
+        "incident_id": "INC-0003",
+        "site_id": "LHR-045",
+        "equipment_model": "NS-200",
+        "warning_code": "A-71",
+        "observed_date": "2026-11-02",
+        "recorded_reading": "",
+        "recorded_finding": "Temperature signal unavailable.",
+        "resolution_summary": "Instrumentation review completed.",
+        "status": "Closed"
+      }
+    ],
+    "images": [],
+    "sites": [
+      {
+        "site_id": "LHR-045",
+        "region": "Lahore",
+        "equipment_model": "NS-200",
+        "asset_id": "NS200-045",
+        "site_type": "Rooftop"
+      }
+    ],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "lookup_incidents",
+      "args": {
+        "site_id": "LHR-045",
+        "warning_code": "A-17"
+      },
+      "result": "{\"site_id\": \"LHR-045\", \"filter_code\": \"A-17\", \"match_count\": 2, \"matches\": [{\"incident_id\": \"INC-0001\", \"site_id\": \"LHR-045\", \"equipment_model\": \"NS-200\", \"warning_code\": \"A-17\", \"observed_date\": \"2026-08-12\", \"recorded_reading\": \"47 C\", \"recorded_finding\": \"Specialist recorded restricted external airflow.\", \"resolution_summary\": \"Authorized cooling team resolved condition.\", \"status\": \"Closed\"}, {\"incident_id\": \"INC-0002\", \"site_id\": \"LHR-045\", \"equipment_model\": \"NS-200\", \"warning_code\": \"A-17\", \"observed_date\": \"2026-10-04\", \"recorded_reading\": \"49 C\", \"recorded_finding\": \"Specialist recorded cooling-system fault.\", \"resolution_summary\": \"Authorized cooling team completed repair.\", \"status\": \"Closed\"}], \"other_codes_at_site\": [{\"incident_id\": \"INC-0003\", \"warning_code\": \"A-71\", \"observed_date\": \"2026-11-02\", \"status\": \"Closed\"}], \"governing_rule\": {\"section_id\": \"TG-06\", \"chunk_id\": \"troubleshooting_guide::TG-06::0\", \"title\": \"Historical incident lookup\", \"text\": \"Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.\"}}",
+      "ms": 14
+    }
+  ],
+  "seconds": 2.4,
+  "test_id": "T04",
+  "question": "Has A-17 occurred at LHR-045 before?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

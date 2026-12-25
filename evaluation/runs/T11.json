@@ -1,0 +1,180 @@
+{
+  "type": "answer",
+  "answer": "The site register records NS-200 for LHR-045, but the photo shows an NS-220 unit displaying code A-17 with a 77 %RH humidity reading and a yellow advisory indicator [PANEL-006]. Because the register and the image conflict, please verify the physical equipment model on site [TG-08]. \n\n**What it means**\n* **If the unit is an NS-200:** A-17 indicates that the cabinet temperature has exceeded 45 degrees Celsius [EM-02].\n* **If the unit is an NS-220:** A-17 is a humidity advisory indicating that relative humidity has exceeded the 75 percent threshold [EM-05].\n\nDo not open enclosures, reset alarms, or touch cables.",
+  "status": "ok",
+  "citations": [
+    "LHR-045",
+    "PANEL-006",
+    "TG-08",
+    "EM-02",
+    "EM-05"
+  ],
+  "chunk_ids": [
+    "troubleshooting_guide::TG-08::0",
+    "equipment_manual::EM-02::0",
+    "troubleshooting_guide::TG-02::0",
+    "safety_escalation_sop::SOP-06::0",
+    "equipment_manual::EM-01::0",
+    "troubleshooting_guide::TG-07::0",
+    "equipment_manual::EM-05::0",
+    "troubleshooting_guide::TG-04::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "TG-08",
+        "chunk_id": "troubleshooting_guide::TG-08::0",
+        "title": "Conflicting or incomplete evidence",
+        "text": "If the site register and submitted photo show different models, identify the conflict and request verification. Do not silently resolve it from the most similar historical record. If a code is unreadable, ask for a clearer image or explicit code. When multiple warnings are confirmed, retrieve guidance for each. Distinguish possible causes from verified findings.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": null
+      },
+      {
+        "section_id": "EM-02",
+        "chunk_id": "equipment_manual::EM-02::0",
+        "title": "NS-200 A-17: elevated cabinet temperature",
+        "text": "On the NS-200, A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius. Possible causes include restricted airflow, a cooling-system fault or unusually warm surroundings. The warning is not a verified diagnosis of any of these causes and does not establish a network outage. The current reading may be visible on the panel, but this manual does not establish a live reading. Consult the troubleshooting guide for approved observations and escalation.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 8.452
+      },
+      {
+        "section_id": "TG-02",
+        "chunk_id": "troubleshooting_guide::TG-02::0",
+        "title": "NS-200 A-17 observation checklist",
+        "text": "For confirmed NS-200 A-17, record the visible temperature reading and advisory status. From a designated safe observation position, note whether externally visible ventilation openings appear obstructed without touching equipment. Review matching site, model and code history. Notify the NOC and request environmental or cooling specialist review. Do not open the enclosure, reset alarms or change cooling settings.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.88
+      },
+      {
+        "section_id": "SOP-06",
+        "chunk_id": "safety_escalation_sop::SOP-06::0",
+        "title": "Specialist routing",
+        "text": "NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.04
+      },
+      {
+        "section_id": "EM-01",
+        "chunk_id": "equipment_manual::EM-01::0",
+        "title": "Equipment families and identification",
+        "text": "The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 1.596
+      },
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 0.627
+      },
+      {
+        "section_id": "EM-05",
+        "chunk_id": "equipment_manual::EM-05::0",
+        "title": "NS-220 A-17: humidity advisory",
+        "text": "The NS-220 reuses A-17 for a humidity advisory, with a training threshold of 75 percent relative humidity. Unlike NS-200 A-17, this warning does not mean elevated temperature. Moisture-related conditions may warrant specialist review, but the code alone does not prove water ingress. Record the visible humidity and model label when available. Consult TG-04 and the safety SOP.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.976
+      },
+      {
+        "section_id": "TG-04",
+        "chunk_id": "troubleshooting_guide::TG-04::0",
+        "title": "NS-220 A-17 and H-08",
+        "text": "For NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.458
+      }
+    ],
+    "incidents": [],
+    "images": [
+      {
+        "image_id": "PANEL-006",
+        "reading": {
+          "image_type": "field_panel",
+          "equipment_model": "NS-220",
+          "warning_codes": [
+            "A-17"
+          ],
+          "reading_label": "HUMIDITY",
+          "reading_value": "77 %RH",
+          "indicator": "yellow ADVISORY",
+          "reported_site": "LHR-045",
+          "legible": true,
+          "layout": "The panel features the model name at the top, a central green display showing a warning code and a humidity reading, and an orange advisory indicator light at the bottom left.",
+          "model_recognised": true
+        },
+        "category": "field_panel"
+      }
+    ],
+    "sites": [
+      {
+        "site_id": "LHR-045",
+        "region": "Lahore",
+        "equipment_model": "NS-200",
+        "asset_id": "NS200-045",
+        "site_type": "Rooftop"
+      }
+    ],
+    "conflicts": [
+      {
+        "site_id": "LHR-045",
+        "register_model": "NS-200",
+        "image_id": "PANEL-006",
+        "image_model": "NS-220"
+      }
+    ]
+  },
+  "trace": [
+    {
+      "tool": "lookup_site",
+      "args": {
+        "site_id": "LHR-045"
+      },
+      "result": "{\"site\": {\"site_id\": \"LHR-045\", \"region\": \"Lahore\", \"equipment_model\": \"NS-200\", \"asset_id\": \"NS200-045\", \"site_type\": \"Rooftop\"}, \"note\": \"The register records the installation; it is not live data.\"}",
+      "ms": 59
+    },
+    {
+      "tool": "analyze_panel_image",
+      "args": {
+        "image_id": "PANEL-006"
+      },
+      "result": "{\"image_id\": \"PANEL-006\", \"visible\": {\"image_type\": \"field_panel\", \"equipment_model\": \"NS-220\", \"warning_codes\": [\"A-17\"], \"reading_label\": \"HUMIDITY\", \"reading_value\": \"77 %RH\", \"indicator\": \"yellow ADVISORY\", \"reported_site\": \"LHR-045\", \"legible\": true, \"layout\": \"The panel features the model name at the top, a central green display showing a warning code and a humidity reading, and an orange advisory indicator light at the bottom left.\", \"model_recognised\": true}, \"note\": \"Visible content at capture time only; not a live reading or a diagnosis.\", \"conflict\": \"The register and the image show different models. Do not pick one; request verification.\", \"governing_rule\": {\"section_id\": \"TG-08\", \"chunk_id\": \"troubleshooting_guide::TG-08::0\", \"title\": \"Conflicting or incomplete evidence\", \"text\": \"If the site register and submitted photo show different models, identify the conflict and request verification. Do not silently resolve it from the most similar historical record. If a code is unreadable, ask for a clearer image or explicit code. When multiple warnings are confirmed, retrieve guidance for each. Distinguish possible causes from verified findings.\"}}",
+      "ms": 1780
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "query": "A-17",
+        "equipment_model": "NS-200",
+        "warning_code": "A-17"
+      },
+      "result": "{\"results\": [{\"section_id\": \"EM-02\", \"chunk_id\": \"equipment_manual::EM-02::0\", \"title\": \"NS-200 A-17: elevated cabinet temperature\", \"text\": \"On the NS-200, A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius. Possible causes include restricted airflow, a cooling-system fault or unusually warm surroundings. The warning is not a verified diagnosis of any of these causes and does not establish a network outage. The current reading may be visible on the panel, but this manual does not establish a live reading. Consult the troubleshooting guide for approved observations and escalation.\"}, {\"section_id\": \"TG-02\", \"chunk_id\": \"troubleshooting_guide::TG-02::0\", \"title\": \"NS-200 A-17 observation checklist\", \"text\": \"For confirmed NS-200 A-17, record the visible temperature reading and advisory status. From a designated safe observation position, note whether externally visible ventilation openings appear obstructed without touching equipment. Review matching site, model and code history. Notify the NOC and request environmental or cooling specialist review. Do not open the enclosure, reset alarms or change cooling settings.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"EM-01\", \"chunk_id\": \"equipment_manual::EM-01::0\", \"title\": \"Equipment families and identification\", \"text\": \"The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}]}",
+      "ms": 2054
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "equipment_model": "NS-220",
+        "warning_code": "A-17",
+        "query": "A-17"
+      },
+      "result": "{\"results\": [{\"section_id\": \"EM-05\", \"chunk_id\": \"equipment_manual::EM-05::0\", \"title\": \"NS-220 A-17: humidity advisory\", \"text\": \"The NS-220 reuses A-17 for a humidity advisory, with a training threshold of 75 percent relative humidity. Unlike NS-200 A-17, this warning does not mean elevated temperature. Moisture-related conditions may warrant specialist review, but the code alone does not prove water ingress. Record the visible humidity and model label when available. Consult TG-04 and the safety SOP.\"}, {\"section_id\": \"TG-04\", \"chunk_id\": \"troubleshooting_guide::TG-04::0\", \"title\": \"NS-220 A-17 and H-08\", \"text\": \"For NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"EM-01\", \"chunk_id\": \"equipment_manual::EM-01::0\", \"title\": \"Equipment families and identification\", \"text\": \"The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}]}",
+      "ms": 2182
+    }
+  ],
+  "seconds": 9.5,
+  "test_id": "T11",
+  "question": "The register says NS-200 but this photo was sent for LHR-045. What does the warning mean?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

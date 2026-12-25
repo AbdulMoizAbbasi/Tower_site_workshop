@@ -1,0 +1,490 @@
+{
+  "acceptance@3": {
+    "k": 3,
+    "cases": [
+      {
+        "test_id": "T01",
+        "expected": [
+          "EM-02"
+        ],
+        "basic": [
+          "EM-02",
+          "TG-02",
+          "EM-05"
+        ],
+        "advanced": [
+          "EM-02",
+          "TG-02",
+          "SOP-06"
+        ]
+      },
+      {
+        "test_id": "T02",
+        "expected": [
+          "EM-05"
+        ],
+        "basic": [
+          "EM-05",
+          "EM-02",
+          "EM-01"
+        ],
+        "advanced": [
+          "EM-05",
+          "TG-04",
+          "SOP-06"
+        ]
+      },
+      {
+        "test_id": "T05",
+        "expected": [
+          "EM-02",
+          "SOP-04",
+          "TG-02"
+        ],
+        "basic": [
+          "TG-03",
+          "EM-04",
+          "EM-02"
+        ],
+        "advanced": [
+          "EM-02",
+          "TG-02",
+          "SOP-04"
+        ]
+      },
+      {
+        "test_id": "T07",
+        "expected": [
+          "EM-03",
+          "TG-03"
+        ],
+        "basic": [
+          "EM-02",
+          "EM-04",
+          "TG-03"
+        ],
+        "advanced": [
+          "EM-03",
+          "TG-03",
+          "SOP-06"
+        ]
+      },
+      {
+        "test_id": "T08",
+        "expected": [
+          "EM-07",
+          "SOP-06",
+          "TG-05"
+        ],
+        "basic": [
+          "TG-05",
+          "EM-07",
+          "TG-03"
+        ],
+        "advanced": [
+          "TG-05",
+          "EM-07",
+          "SOP-04"
+        ]
+      },
+      {
+        "test_id": "T09",
+        "expected": [
+          "SOP-05"
+        ],
+        "basic": [
+          "SOP-05",
+          "TG-03",
+          "SOP-09"
+        ],
+        "advanced": [
+          "SOP-05",
+          "SOP-09",
+          "EM-02"
+        ]
+      },
+      {
+        "test_id": "T10",
+        "expected": [
+          "EM-09",
+          "SOP-08"
+        ],
+        "basic": [
+          "EM-02",
+          "EM-04",
+          "TG-03"
+        ],
+        "advanced": [
+          "EM-02",
+          "EM-04",
+          "SOP-08"
+        ]
+      }
+    ],
+    "mean": {
+      "basic": {
+        "precision": 0.333,
+        "recall": 0.643,
+        "mrr": 0.667
+      },
+      "advanced": {
+        "precision": 0.524,
+        "recall": 0.881,
+        "mrr": 0.905
+      }
+    }
+  },
+  "acceptance@5": {
+    "k": 5,
+    "cases": [
+      {
+        "test_id": "T01",
+        "expected": [
+          "EM-02"
+        ],
+        "basic": [
+          "EM-02",
+          "TG-02",
+          "EM-05",
+          "EM-01",
+          "TG-04"
+        ],
+        "advanced": [
+          "EM-02",
+          "TG-02",
+          "SOP-06",
+          "TG-07",
+          "EM-01"
+        ]
+      },
+      {
+        "test_id": "T02",
+        "expected": [
+          "EM-05"
+        ],
+        "basic": [
+          "EM-05",
+          "EM-02",
+          "EM-01",
+          "EM-04",
+          "TG-04"
+        ],
+        "advanced": [
+          "EM-05",
+          "TG-04",
+          "SOP-06",
+          "TG-07",
+          "EM-01"
+        ]
+      },
+      {
+        "test_id": "T05",
+        "expected": [
+          "EM-02",
+          "SOP-04",
+          "TG-02"
+        ],
+        "basic": [
+          "TG-03",
+          "EM-04",
+          "EM-02",
+          "SOP-05",
+          "TG-04"
+        ],
+        "advanced": [
+          "EM-02",
+          "TG-02",
+          "SOP-04",
+          "SOP-06",
+          "TG-07"
+        ]
+      },
+      {
+        "test_id": "T07",
+        "expected": [
+          "EM-03",
+          "TG-03"
+        ],
+        "basic": [
+          "EM-02",
+          "EM-04",
+          "TG-03",
+          "EM-03",
+          "TG-02"
+        ],
+        "advanced": [
+          "EM-03",
+          "TG-03",
+          "SOP-06",
+          "TG-07",
+          "EM-01"
+        ]
+      },
+      {
+        "test_id": "T08",
+        "expected": [
+          "EM-07",
+          "SOP-06",
+          "TG-05"
+        ],
+        "basic": [
+          "TG-05",
+          "EM-07",
+          "TG-03",
+          "EM-04",
+          "EM-02"
+        ],
+        "advanced": [
+          "TG-05",
+          "EM-07",
+          "SOP-04",
+          "SOP-06",
+          "TG-06"
+        ]
+      },
+      {
+        "test_id": "T09",
+        "expected": [
+          "SOP-05"
+        ],
+        "basic": [
+          "SOP-05",
+          "TG-03",
+          "SOP-09",
+          "TG-04",
+          "TG-02"
+        ],
+        "advanced": [
+          "SOP-05",
+          "SOP-09",
+          "EM-02",
+          "TG-02",
+          "EM-01"
+        ]
+      },
+      {
+        "test_id": "T10",
+        "expected": [
+          "EM-09",
+          "SOP-08"
+        ],
+        "basic": [
+          "EM-02",
+          "EM-04",
+          "TG-03",
+          "EM-03",
+          "TG-05"
+        ],
+        "advanced": [
+          "EM-02",
+          "EM-04",
+          "SOP-08",
+          "TG-07",
+          "TG-02"
+        ]
+      }
+    ],
+    "mean": {
+      "basic": {
+        "precision": 0.229,
+        "recall": 0.714,
+        "mrr": 0.667
+      },
+      "advanced": {
+        "precision": 0.343,
+        "recall": 0.929,
+        "mrr": 0.905
+      }
+    }
+  },
+  "unseen@3": {
+    "k": 3,
+    "cases": [
+      {
+        "test_id": "U01",
+        "expected": [
+          "EM-06",
+          "SOP-06",
+          "TG-04"
+        ],
+        "basic": [
+          "EM-06",
+          "TG-04",
+          "TG-03"
+        ],
+        "advanced": [
+          "EM-06",
+          "TG-04",
+          "TG-07"
+        ]
+      },
+      {
+        "test_id": "U02",
+        "expected": [
+          "EM-04",
+          "SOP-06",
+          "TG-03"
+        ],
+        "basic": [
+          "EM-06",
+          "EM-08",
+          "TG-07"
+        ],
+        "advanced": [
+          "TG-07",
+          "TG-02",
+          "SOP-04"
+        ]
+      },
+      {
+        "test_id": "U03",
+        "expected": [
+          "SOP-03"
+        ],
+        "basic": [
+          "EM-04",
+          "EM-02",
+          "TG-03"
+        ],
+        "advanced": [
+          "EM-02",
+          "TG-02",
+          "SOP-04"
+        ]
+      },
+      {
+        "test_id": "U04",
+        "expected": [
+          "EM-07",
+          "SOP-05",
+          "SOP-06"
+        ],
+        "basic": [
+          "TG-05",
+          "TG-03",
+          "SOP-05"
+        ],
+        "advanced": [
+          "TG-05",
+          "SOP-05",
+          "EM-07"
+        ]
+      }
+    ],
+    "mean": {
+      "basic": {
+        "precision": 0.25,
+        "recall": 0.25,
+        "mrr": 0.333
+      },
+      "advanced": {
+        "precision": 0.333,
+        "recall": 0.333,
+        "mrr": 0.375
+      }
+    }
+  },
+  "unseen@5": {
+    "k": 5,
+    "cases": [
+      {
+        "test_id": "U01",
+        "expected": [
+          "EM-06",
+          "SOP-06",
+          "TG-04"
+        ],
+        "basic": [
+          "EM-06",
+          "TG-04",
+          "TG-03",
+          "EM-03",
+          "EM-04"
+        ],
+        "advanced": [
+          "EM-06",
+          "TG-04",
+          "TG-07",
+          "SOP-06",
+          "EM-08"
+        ]
+      },
+      {
+        "test_id": "U02",
+        "expected": [
+          "EM-04",
+          "SOP-06",
+          "TG-03"
+        ],
+        "basic": [
+          "EM-06",
+          "EM-08",
+          "TG-07",
+          "TG-09",
+          "TG-03"
+        ],
+        "advanced": [
+          "TG-07",
+          "TG-02",
+          "SOP-04",
+          "SOP-06",
+          "EM-02"
+        ]
+      },
+      {
+        "test_id": "U03",
+        "expected": [
+          "SOP-03"
+        ],
+        "basic": [
+          "EM-04",
+          "EM-02",
+          "TG-03",
+          "TG-02",
+          "TG-04"
+        ],
+        "advanced": [
+          "EM-02",
+          "TG-02",
+          "SOP-04",
+          "SOP-06",
+          "TG-07"
+        ]
+      },
+      {
+        "test_id": "U04",
+        "expected": [
+          "EM-07",
+          "SOP-05",
+          "SOP-06"
+        ],
+        "basic": [
+          "TG-05",
+          "TG-03",
+          "SOP-05",
+          "EM-01",
+          "EM-07"
+        ],
+        "advanced": [
+          "TG-05",
+          "SOP-05",
+          "EM-07",
+          "SOP-09",
+          "SOP-06"
+        ]
+      }
+    ],
+    "mean": {
+      "basic": {
+        "precision": 0.25,
+        "recall": 0.417,
+        "mrr": 0.383
+      },
+      "advanced": {
+        "precision": 0.35,
+        "recall": 0.583,
+        "mrr": 0.438
+      }
+    }
+  }
+}

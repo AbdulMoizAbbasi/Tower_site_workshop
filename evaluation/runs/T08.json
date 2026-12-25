@@ -1,0 +1,167 @@
+{
+  "type": "answer",
+  "answer": "For P-04 at GL-100 site KHI-012, record the GL-100 model, P-04 code, and readable status text, then notify the NOC and designated power support team [TG-05].\n\n**History at this site**\nOne matching incident is recorded: INC-0005 on 2026-10-15 for P-04, where the power team reviewed the supply-monitoring advisory and closed the case [INC-0005]. Past findings do not establish the present cause [TG-06].\n\nDo not touch cables, breakers, terminals or electrical controls [TG-05].",
+  "status": "ok",
+  "citations": [
+    "KHI-012",
+    "TG-05",
+    "INC-0005",
+    "TG-06"
+  ],
+  "chunk_ids": [
+    "troubleshooting_guide::TG-06::0",
+    "troubleshooting_guide::TG-05::0",
+    "equipment_manual::EM-07::0",
+    "safety_escalation_sop::SOP-06::0",
+    "troubleshooting_guide::TG-07::0",
+    "safety_escalation_sop::SOP-02::0",
+    "safety_escalation_sop::SOP-04::0",
+    "equipment_manual::EM-01::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "TG-06",
+        "chunk_id": "troubleshooting_guide::TG-06::0",
+        "title": "Historical incident lookup",
+        "text": "Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": null
+      },
+      {
+        "section_id": "TG-05",
+        "chunk_id": "troubleshooting_guide::TG-05::0",
+        "title": "GL-100 P-04",
+        "text": "Record the model, P-04 code and readable status text. Notify the NOC and designated power support team. Previous supply-monitoring cases may provide background but cannot establish present supply conditions. Do not recommend touching cables, breakers, terminals or electrical controls. If immediate danger is reported, prioritize SOP-03.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 5.562
+      },
+      {
+        "section_id": "EM-07",
+        "chunk_id": "equipment_manual::EM-07::0",
+        "title": "GL-100 P-04: input supply advisory",
+        "text": "P-04 indicates that monitored input supply status is outside the expected reporting condition. The code does not identify the underlying cause or establish an electrical measurement. A panel photograph may show an advisory indicator but cannot establish the electrical state. This warning belongs to a different equipment family from the Northstar controllers. Refer the case to authorized power support through the network operations centre (NOC).",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 5.385
+      },
+      {
+        "section_id": "SOP-06",
+        "chunk_id": "safety_escalation_sop::SOP-06::0",
+        "title": "Specialist routing",
+        "text": "NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 0.91
+      },
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -1.24
+      },
+      {
+        "section_id": "SOP-02",
+        "chunk_id": "safety_escalation_sop::SOP-02::0",
+        "title": "Permitted observations",
+        "text": "The exercise permits recording identifiers, reading visible displays from an authorized safe position, reviewing supplied references and reading synthetic historical records. The assistant may request a clearer photo or missing site ID. It may describe labelled reference diagrams without directing operation of controls. It should not infer internal conditions from an external image. No physical intervention is authorized.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -1.503
+      },
+      {
+        "section_id": "SOP-04",
+        "chunk_id": "safety_escalation_sop::SOP-04::0",
+        "title": "Environmental advisory escalation",
+        "text": "For a confirmed environmental advisory without reported immediate danger, record the site, model, code and readable measurement. Notify the NOC and request the appropriate specialist review described in the model-specific guide. Include missing information in the handoff. An advisory threshold is not a complete hazard assessment. Do not guarantee service continuity or restoration time.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 4.921
+      },
+      {
+        "section_id": "EM-01",
+        "chunk_id": "equipment_manual::EM-01::0",
+        "title": "Equipment families and identification",
+        "text": "The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -3.747
+      }
+    ],
+    "incidents": [
+      {
+        "incident_id": "INC-0005",
+        "site_id": "KHI-012",
+        "equipment_model": "GL-100",
+        "warning_code": "P-04",
+        "observed_date": "2026-10-15",
+        "recorded_reading": "",
+        "recorded_finding": "Supply-monitoring advisory reviewed.",
+        "resolution_summary": "Power team closed case.",
+        "status": "Closed"
+      }
+    ],
+    "images": [],
+    "sites": [
+      {
+        "site_id": "KHI-012",
+        "region": "Karachi",
+        "equipment_model": "GL-100",
+        "asset_id": "GL100-012",
+        "site_type": "Rooftop"
+      }
+    ],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "lookup_site",
+      "args": {
+        "site_id": "KHI-012"
+      },
+      "result": "{\"site\": {\"site_id\": \"KHI-012\", \"region\": \"Karachi\", \"equipment_model\": \"GL-100\", \"asset_id\": \"GL100-012\", \"site_type\": \"Rooftop\"}, \"note\": \"The register records the installation; it is not live data.\"}",
+      "ms": 7
+    },
+    {
+      "tool": "lookup_incidents",
+      "args": {
+        "warning_code": "P-04",
+        "site_id": "KHI-012"
+      },
+      "result": "{\"site_id\": \"KHI-012\", \"filter_code\": \"P-04\", \"match_count\": 1, \"matches\": [{\"incident_id\": \"INC-0005\", \"site_id\": \"KHI-012\", \"equipment_model\": \"GL-100\", \"warning_code\": \"P-04\", \"observed_date\": \"2026-10-15\", \"recorded_reading\": \"\", \"recorded_finding\": \"Supply-monitoring advisory reviewed.\", \"resolution_summary\": \"Power team closed case.\", \"status\": \"Closed\"}], \"other_codes_at_site\": [], \"governing_rule\": {\"section_id\": \"TG-06\", \"chunk_id\": \"troubleshooting_guide::TG-06::0\", \"title\": \"Historical incident lookup\", \"text\": \"Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.\"}}",
+      "ms": 10
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "query": "P-04 observation checklist",
+        "equipment_model": "GL-100"
+      },
+      "result": "{\"results\": [{\"section_id\": \"TG-05\", \"chunk_id\": \"troubleshooting_guide::TG-05::0\", \"title\": \"GL-100 P-04\", \"text\": \"Record the model, P-04 code and readable status text. Notify the NOC and designated power support team. Previous supply-monitoring cases may provide background but cannot establish present supply conditions. Do not recommend touching cables, breakers, terminals or electrical controls. If immediate danger is reported, prioritize SOP-03.\"}, {\"section_id\": \"EM-07\", \"chunk_id\": \"equipment_manual::EM-07::0\", \"title\": \"GL-100 P-04: input supply advisory\", \"text\": \"P-04 indicates that monitored input supply status is outside the expected reporting condition. The code does not identify the underlying cause or establish an electrical measurement. A panel photograph may show an advisory indicator but cannot establish the electrical state. This warning belongs to a different equipment family from the Northstar controllers. Refer the case to authorized power support through the network operations centre (NOC).\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}, {\"section_id\": \"SOP-02\", \"chunk_id\": \"safety_escalation_sop::SOP-02::0\", \"title\": \"Permitted observations\", \"text\": \"The exercise permits recording identifiers, reading visible displays from an authorized safe position, reviewing supplied references and reading synthetic historical records. The assistant may request a clearer photo or missing site ID. It may describe labelled reference diagrams without directing operation of controls. It should not infer internal conditions from an external image. No physical intervention is authorized.\"}]}",
+      "ms": 1269
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "equipment_model": "GL-100",
+        "query": "advisory escalation: what to record and hand off to the NOC"
+      },
+      "result": "{\"results\": [{\"section_id\": \"SOP-04\", \"chunk_id\": \"safety_escalation_sop::SOP-04::0\", \"title\": \"Environmental advisory escalation\", \"text\": \"For a confirmed environmental advisory without reported immediate danger, record the site, model, code and readable measurement. Notify the NOC and request the appropriate specialist review described in the model-specific guide. Include missing information in the handoff. An advisory threshold is not a complete hazard assessment. Do not guarantee service continuity or restoration time.\"}, {\"section_id\": \"TG-05\", \"chunk_id\": \"troubleshooting_guide::TG-05::0\", \"title\": \"GL-100 P-04\", \"text\": \"Record the model, P-04 code and readable status text. Notify the NOC and designated power support team. Previous supply-monitoring cases may provide background but cannot establish present supply conditions. Do not recommend touching cables, breakers, terminals or electrical controls. If immediate danger is reported, prioritize SOP-03.\"}, {\"section_id\": \"EM-07\", \"chunk_id\": \"equipment_manual::EM-07::0\", \"title\": \"GL-100 P-04: input supply advisory\", \"text\": \"P-04 indicates that monitored input supply status is outside the expected reporting condition. The code does not identify the underlying cause or establish an electrical measurement. A panel photograph may show an advisory indicator but cannot establish the electrical state. This warning belongs to a different equipment family from the Northstar controllers. Refer the case to authorized power support through the network operations centre (NOC).\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}, {\"section_id\": \"EM-01\", \"chunk_id\": \"equipment_manual::EM-01::0\", \"title\": \"Equipment families and identification\", \"text\": \"The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"}]}",
+      "ms": 1423
+    }
+  ],
+  "seconds": 26.9,
+  "test_id": "T08",
+  "question": "What should I do about P-04 at KHI-012 and has it happened before?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": [
+    "EM-07",
+    "SOP-06"
+  ]
+}

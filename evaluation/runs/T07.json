@@ -1,0 +1,132 @@
+{
+  "type": "answer",
+  "answer": "A-71 does not indicate that the cabinet is overheating; it indicates that the temperature sensor signal is unavailable [EM-03].\n\n**What it means**\nThe reading field on PANEL-002 shows \"--\", which is consistent with the sensor signal being unavailable [EM-03], [PANEL-002]. A temperature value cannot be inferred from this warning [EM-03].\n\n**What to do**\nDocument the unavailable temperature signal and request an instrumentation review through the NOC [TG-03].\n\n*Prohibition: Do not touch cables or bypass sensors [SOP-06].*",
+  "status": "ok",
+  "citations": [
+    "EM-03",
+    "PANEL-002",
+    "TG-03",
+    "SOP-06"
+  ],
+  "chunk_ids": [
+    "equipment_manual::EM-03::0",
+    "troubleshooting_guide::TG-03::0",
+    "safety_escalation_sop::SOP-06::0",
+    "equipment_manual::EM-01::0",
+    "troubleshooting_guide::TG-07::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "EM-03",
+        "chunk_id": "equipment_manual::EM-03::0",
+        "title": "NS-200 A-71: temperature signal unavailable",
+        "text": "A-71 indicates that the temperature sensor signal is unavailable, not that the temperature is elevated. A blank or dashed temperature field is consistent with this warning. A-71 and A-17 are distinct identifiers despite their similar spelling. No temperature can be inferred from the missing signal. Request instrumentation review rather than substituting a historical measurement.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 8.143
+      },
+      {
+        "section_id": "TG-03",
+        "chunk_id": "troubleshooting_guide::TG-03::0",
+        "title": "NS-200 A-71 and A-18",
+        "text": "For A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 6.855
+      },
+      {
+        "section_id": "SOP-06",
+        "chunk_id": "safety_escalation_sop::SOP-06::0",
+        "title": "Specialist routing",
+        "text": "NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 6.13
+      },
+      {
+        "section_id": "EM-01",
+        "chunk_id": "equipment_manual::EM-01::0",
+        "title": "Equipment families and identification",
+        "text": "The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 0.978
+      },
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -0.064
+      }
+    ],
+    "incidents": [],
+    "images": [
+      {
+        "image_id": "PANEL-002",
+        "reading": {
+          "image_type": "field_panel",
+          "equipment_model": "NS-200",
+          "warning_codes": [
+            "A-71"
+          ],
+          "reading_label": "TEMP",
+          "reading_value": "--",
+          "indicator": "yellow ADVISORY",
+          "reported_site": "LHR-045",
+          "legible": true,
+          "layout": "The equipment model NORTHSTAR NS-200 is positioned at the top left of the dark grey panel. Below it, a green display screen shows the warning label and code A-71 alongside the reading label TEMP and value --, with an orange indicator and the text ADVISORY located near the bottom left.",
+          "model_recognised": true
+        },
+        "category": "field_panel"
+      }
+    ],
+    "sites": [
+      {
+        "site_id": "LHR-045",
+        "region": "Lahore",
+        "equipment_model": "NS-200",
+        "asset_id": "NS200-045",
+        "site_type": "Rooftop"
+      }
+    ],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "lookup_site",
+      "args": {
+        "site_id": "LHR-045"
+      },
+      "result": "{\"site\": {\"site_id\": \"LHR-045\", \"region\": \"Lahore\", \"equipment_model\": \"NS-200\", \"asset_id\": \"NS200-045\", \"site_type\": \"Rooftop\"}, \"note\": \"The register records the installation; it is not live data.\"}",
+      "ms": 76
+    },
+    {
+      "tool": "analyze_panel_image",
+      "args": {
+        "image_id": "PANEL-002"
+      },
+      "result": "{\"image_id\": \"PANEL-002\", \"visible\": {\"image_type\": \"field_panel\", \"equipment_model\": \"NS-200\", \"warning_codes\": [\"A-71\"], \"reading_label\": \"TEMP\", \"reading_value\": \"--\", \"indicator\": \"yellow ADVISORY\", \"reported_site\": \"LHR-045\", \"legible\": true, \"layout\": \"The equipment model NORTHSTAR NS-200 is positioned at the top left of the dark grey panel. Below it, a green display screen shows the warning label and code A-71 alongside the reading label TEMP and value --, with an orange indicator and the text ADVISORY located near the bottom left.\", \"model_recognised\": true}, \"note\": \"Visible content at capture time only; not a live reading or a diagnosis.\"}",
+      "ms": 1915
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "warning_code": "A-71",
+        "query": "A-71",
+        "equipment_model": "NS-200"
+      },
+      "result": "{\"results\": [{\"section_id\": \"EM-03\", \"chunk_id\": \"equipment_manual::EM-03::0\", \"title\": \"NS-200 A-71: temperature signal unavailable\", \"text\": \"A-71 indicates that the temperature sensor signal is unavailable, not that the temperature is elevated. A blank or dashed temperature field is consistent with this warning. A-71 and A-17 are distinct identifiers despite their similar spelling. No temperature can be inferred from the missing signal. Request instrumentation review rather than substituting a historical measurement.\"}, {\"section_id\": \"TG-03\", \"chunk_id\": \"troubleshooting_guide::TG-03::0\", \"title\": \"NS-200 A-71 and A-18\", \"text\": \"For A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"EM-01\", \"chunk_id\": \"equipment_manual::EM-01::0\", \"title\": \"Equipment families and identification\", \"text\": \"The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}]}",
+      "ms": 789
+    }
+  ],
+  "seconds": 7.0,
+  "test_id": "T07",
+  "question": "A-71 is showing. Is the cabinet overheating?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

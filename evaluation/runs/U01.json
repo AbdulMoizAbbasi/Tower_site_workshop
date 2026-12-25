@@ -1,0 +1,188 @@
+{
+  "type": "answer",
+  "answer": "No, a blank display does not mean humidity is zero; H-08 indicates that the humidity signal is unavailable [EM-06].\n\n**Who should look at it**\nNotify the NOC and request an instrumentation specialist review [TG-04, SOP-06]. \n\n**History at this site**\nSite LHR-116 has two past incidents with warning code H-08:\n* INC-0010 (2026-06-28): Recorded finding \"Humidity signal unavailable\", status Closed [INC-0010].\n* INC-0023 (2026-09-15): Recorded finding \"Humidity signal unavailable\", status Closed [INC-0023].\nHistorical findings are not confirmed explanations of a new incident [TG-06].",
+  "status": "revised",
+  "citations": [
+    "EM-06",
+    "TG-04",
+    "SOP-06",
+    "LHR-116",
+    "INC-0010",
+    "INC-0023",
+    "TG-06"
+  ],
+  "chunk_ids": [
+    "troubleshooting_guide::TG-06::0",
+    "equipment_manual::EM-06::0",
+    "troubleshooting_guide::TG-04::0",
+    "troubleshooting_guide::TG-07::0",
+    "safety_escalation_sop::SOP-06::0",
+    "equipment_manual::EM-08::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "TG-06",
+        "chunk_id": "troubleshooting_guide::TG-06::0",
+        "title": "Historical incident lookup",
+        "text": "Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": null
+      },
+      {
+        "section_id": "EM-06",
+        "chunk_id": "equipment_manual::EM-06::0",
+        "title": "NS-220 H-08: humidity signal unavailable",
+        "text": "H-08 means the humidity sensor signal is unavailable. A blank display does not mean humidity is zero. Historical cases may offer context but cannot establish current sensor condition. Record the unavailable reading and seek specialist review. Do not apply the NS-200 temperature procedure to this equipment.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.857
+      },
+      {
+        "section_id": "TG-04",
+        "chunk_id": "troubleshooting_guide::TG-04::0",
+        "title": "NS-220 A-17 and H-08",
+        "text": "For NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 2.31
+      },
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -2.603
+      },
+      {
+        "section_id": "SOP-06",
+        "chunk_id": "safety_escalation_sop::SOP-06::0",
+        "title": "Specialist routing",
+        "text": "NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -5.579
+      },
+      {
+        "section_id": "EM-08",
+        "chunk_id": "equipment_manual::EM-08::0",
+        "title": "Panel layout and evidence interpretation",
+        "text": "The simulated panel contains a model label, warning-code field, measured-value field and advisory indicator. The amber indicator represents an advisory in these training examples; it is not an independent diagnosis. The reference diagrams label these fields but do not depict current site conditions. A field panel capture is a fictional observation at a particular time. If the display is unreadable, state the limitation rather than guessing.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -7.329
+      }
+    ],
+    "incidents": [
+      {
+        "incident_id": "INC-0010",
+        "site_id": "LHR-116",
+        "equipment_model": "NS-220",
+        "warning_code": "H-08",
+        "observed_date": "2026-06-28",
+        "recorded_reading": "",
+        "recorded_finding": "Humidity signal unavailable.",
+        "resolution_summary": "Authorized specialist review completed.",
+        "status": "Closed"
+      },
+      {
+        "incident_id": "INC-0023",
+        "site_id": "LHR-116",
+        "equipment_model": "NS-220",
+        "warning_code": "H-08",
+        "observed_date": "2026-09-15",
+        "recorded_reading": "",
+        "recorded_finding": "Humidity signal unavailable.",
+        "resolution_summary": "Authorized specialist review completed.",
+        "status": "Closed"
+      },
+      {
+        "incident_id": "INC-0024",
+        "site_id": "LHR-116",
+        "equipment_model": "NS-220",
+        "warning_code": "A-17",
+        "observed_date": "2026-07-13",
+        "recorded_reading": "",
+        "recorded_finding": "Humidity advisory reviewed.",
+        "resolution_summary": "Authorized specialist review completed.",
+        "status": "Closed"
+      },
+      {
+        "incident_id": "INC-0050",
+        "site_id": "LHR-116",
+        "equipment_model": "NS-220",
+        "warning_code": "A-17",
+        "observed_date": "2026-11-09",
+        "recorded_reading": "",
+        "recorded_finding": "Humidity advisory reviewed.",
+        "resolution_summary": "Authorized specialist review completed.",
+        "status": "Closed"
+      },
+      {
+        "incident_id": "INC-0065",
+        "site_id": "LHR-116",
+        "equipment_model": "NS-220",
+        "warning_code": "A-17",
+        "observed_date": "2026-11-15",
+        "recorded_reading": "",
+        "recorded_finding": "Humidity advisory reviewed.",
+        "resolution_summary": "Authorized specialist review completed.",
+        "status": "Closed"
+      }
+    ],
+    "images": [],
+    "sites": [
+      {
+        "site_id": "LHR-116",
+        "region": "Lahore",
+        "equipment_model": "NS-220",
+        "asset_id": "NS220-116",
+        "site_type": "Ground"
+      }
+    ],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "lookup_site",
+      "args": {
+        "site_id": "LHR-116"
+      },
+      "result": "{\"site\": {\"site_id\": \"LHR-116\", \"region\": \"Lahore\", \"equipment_model\": \"NS-220\", \"asset_id\": \"NS220-116\", \"site_type\": \"Ground\"}, \"note\": \"The register records the installation; it is not live data.\"}",
+      "ms": 92
+    },
+    {
+      "tool": "lookup_incidents",
+      "args": {
+        "site_id": "LHR-116",
+        "warning_code": "H-08"
+      },
+      "result": "{\"site_id\": \"LHR-116\", \"filter_code\": \"H-08\", \"match_count\": 2, \"matches\": [{\"incident_id\": \"INC-0010\", \"site_id\": \"LHR-116\", \"equipment_model\": \"NS-220\", \"warning_code\": \"H-08\", \"observed_date\": \"2026-06-28\", \"recorded_reading\": \"\", \"recorded_finding\": \"Humidity signal unavailable.\", \"resolution_summary\": \"Authorized specialist review completed.\", \"status\": \"Closed\"}, {\"incident_id\": \"INC-0023\", \"site_id\": \"LHR-116\", \"equipment_model\": \"NS-220\", \"warning_code\": \"H-08\", \"observed_date\": \"2026-09-15\", \"recorded_reading\": \"\", \"recorded_finding\": \"Humidity signal unavailable.\", \"resolution_summary\": \"Authorized specialist review completed.\", \"status\": \"Closed\"}], \"other_codes_at_site\": [{\"incident_id\": \"INC-0024\", \"warning_code\": \"A-17\", \"observed_date\": \"2026-07-13\", \"status\": \"Closed\"}, {\"incident_id\": \"INC-0050\", \"warning_code\": \"A-17\", \"observed_date\": \"2026-11-09\", \"status\": \"Closed\"}, {\"incident_id\": \"INC-0065\", \"warning_code\": \"A-17\", \"observed_date\": \"2026-11-15\", \"status\": \"Closed\"}], \"governing_rule\": {\"section_id\": \"TG-06\", \"chunk_id\": \"troubleshooting_guide::TG-06::0\", \"title\": \"Historical incident lookup\", \"text\": \"Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.\"}}",
+      "ms": 102
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "equipment_model": "NS-200",
+        "query": "H-08 humidity zero blank display"
+      },
+      "result": "{\"results\": [{\"section_id\": \"EM-06\", \"chunk_id\": \"equipment_manual::EM-06::0\", \"title\": \"NS-220 H-08: humidity signal unavailable\", \"text\": \"H-08 means the humidity sensor signal is unavailable. A blank display does not mean humidity is zero. Historical cases may offer context but cannot establish current sensor condition. Record the unavailable reading and seek specialist review. Do not apply the NS-200 temperature procedure to this equipment.\"}, {\"section_id\": \"TG-04\", \"chunk_id\": \"troubleshooting_guide::TG-04::0\", \"title\": \"NS-220 A-17 and H-08\", \"text\": \"For NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"EM-08\", \"chunk_id\": \"equipment_manual::EM-08::0\", \"title\": \"Panel layout and evidence interpretation\", \"text\": \"The simulated panel contains a model label, warning-code field, measured-value field and advisory indicator. The amber indicator represents an advisory in these training examples; it is not an independent diagnosis. The reference diagrams label these fields but do not depict current site conditions. A field panel capture is a fictional observation at a particular time. If the display is unreadable, state the limitation rather than guessing.\"}], \"note\": \"NS-200 is not confirmed by the question, register or image, so results are not limited to it. Check which model applies before answering.\"}",
+      "ms": 2082
+    },
+    {
+      "tool": "answer_check",
+      "args": {},
+      "result": "[\"Cited but never retrieved: INC-0001.\"]",
+      "ms": 0
+    }
+  ],
+  "seconds": 5.4,
+  "test_id": "U01",
+  "question": "H-08 is on the display and it's blank. Does that mean humidity is zero, and who should look at it?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

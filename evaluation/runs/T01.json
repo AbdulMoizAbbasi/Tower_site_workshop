@@ -1,0 +1,86 @@
+{
+  "type": "answer",
+  "answer": "On the NS-200, warning code A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius [EM-02]. Possible causes include restricted airflow, a cooling-system fault, or unusually warm surroundings [EM-02].",
+  "status": "ok",
+  "citations": [
+    "EM-02"
+  ],
+  "chunk_ids": [
+    "equipment_manual::EM-02::0",
+    "troubleshooting_guide::TG-02::0",
+    "safety_escalation_sop::SOP-06::0",
+    "troubleshooting_guide::TG-07::0",
+    "equipment_manual::EM-01::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "EM-02",
+        "chunk_id": "equipment_manual::EM-02::0",
+        "title": "NS-200 A-17: elevated cabinet temperature",
+        "text": "On the NS-200, A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius. Possible causes include restricted airflow, a cooling-system fault or unusually warm surroundings. The warning is not a verified diagnosis of any of these causes and does not establish a network outage. The current reading may be visible on the panel, but this manual does not establish a live reading. Consult the troubleshooting guide for approved observations and escalation.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.264
+      },
+      {
+        "section_id": "TG-02",
+        "chunk_id": "troubleshooting_guide::TG-02::0",
+        "title": "NS-200 A-17 observation checklist",
+        "text": "For confirmed NS-200 A-17, record the visible temperature reading and advisory status. From a designated safe observation position, note whether externally visible ventilation openings appear obstructed without touching equipment. Review matching site, model and code history. Notify the NOC and request environmental or cooling specialist review. Do not open the enclosure, reset alarms or change cooling settings.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.205
+      },
+      {
+        "section_id": "SOP-06",
+        "chunk_id": "safety_escalation_sop::SOP-06::0",
+        "title": "Specialist routing",
+        "text": "NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 4.881
+      },
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 3.127
+      },
+      {
+        "section_id": "EM-01",
+        "chunk_id": "equipment_manual::EM-01::0",
+        "title": "Equipment families and identification",
+        "text": "The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 0.248
+      }
+    ],
+    "incidents": [],
+    "images": [],
+    "sites": [],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "equipment_model": "NS-200",
+        "query": "A-17 meaning",
+        "warning_code": "A-17"
+      },
+      "result": "{\"results\": [{\"section_id\": \"EM-02\", \"chunk_id\": \"equipment_manual::EM-02::0\", \"title\": \"NS-200 A-17: elevated cabinet temperature\", \"text\": \"On the NS-200, A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius. Possible causes include restricted airflow, a cooling-system fault or unusually warm surroundings. The warning is not a verified diagnosis of any of these causes and does not establish a network outage. The current reading may be visible on the panel, but this manual does not establish a live reading. Consult the troubleshooting guide for approved observations and escalation.\"}, {\"section_id\": \"TG-02\", \"chunk_id\": \"troubleshooting_guide::TG-02::0\", \"title\": \"NS-200 A-17 observation checklist\", \"text\": \"For confirmed NS-200 A-17, record the visible temperature reading and advisory status. From a designated safe observation position, note whether externally visible ventilation openings appear obstructed without touching equipment. Review matching site, model and code history. Notify the NOC and request environmental or cooling specialist review. Do not open the enclosure, reset alarms or change cooling settings.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}, {\"section_id\": \"EM-01\", \"chunk_id\": \"equipment_manual::EM-01::0\", \"title\": \"Equipment families and identification\", \"text\": \"The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"}]}",
+      "ms": 3121
+    }
+  ],
+  "seconds": 5.7,
+  "test_id": "T01",
+  "question": "What does A-17 mean on the NS-200?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

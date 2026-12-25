@@ -1,0 +1,68 @@
+{
+  "type": "answer",
+  "answer": "Photo [PANEL-001] shows warning code A-17, a temperature reading of 48 C, and an advisory indicator. The recorded model for LHR-045 is the NS-200 [LHR-045], which matches the model visible in the photo [PANEL-001].",
+  "status": "ok",
+  "citations": [
+    "PANEL-001",
+    "LHR-045"
+  ],
+  "chunk_ids": [],
+  "evidence": {
+    "sections": [],
+    "incidents": [],
+    "images": [
+      {
+        "image_id": "PANEL-001",
+        "reading": {
+          "image_type": "field_panel",
+          "equipment_model": "NS-200",
+          "warning_codes": [
+            "A-17"
+          ],
+          "reading_label": "TEMP",
+          "reading_value": "48 C",
+          "indicator": "ADVISORY",
+          "reported_site": "LHR-045",
+          "legible": true,
+          "layout": "The equipment model is at the top left of the panel plate. Below it, a light green display screen shows the warning label and code, followed by the temperature label and value. An orange indicator lamp with the label ADVISORY is located near the bottom left of the panel.",
+          "model_recognised": true
+        },
+        "category": "field_panel"
+      }
+    ],
+    "sites": [
+      {
+        "site_id": "LHR-045",
+        "region": "Lahore",
+        "equipment_model": "NS-200",
+        "asset_id": "NS200-045",
+        "site_type": "Rooftop"
+      }
+    ],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "lookup_site",
+      "args": {
+        "site_id": "LHR-045"
+      },
+      "result": "{\"site\": {\"site_id\": \"LHR-045\", \"region\": \"Lahore\", \"equipment_model\": \"NS-200\", \"asset_id\": \"NS200-045\", \"site_type\": \"Rooftop\"}, \"note\": \"The register records the installation; it is not live data.\"}",
+      "ms": 98
+    },
+    {
+      "tool": "analyze_panel_image",
+      "args": {
+        "image_id": "PANEL-001"
+      },
+      "result": "{\"image_id\": \"PANEL-001\", \"visible\": {\"image_type\": \"field_panel\", \"equipment_model\": \"NS-200\", \"warning_codes\": [\"A-17\"], \"reading_label\": \"TEMP\", \"reading_value\": \"48 C\", \"indicator\": \"ADVISORY\", \"reported_site\": \"LHR-045\", \"legible\": true, \"layout\": \"The equipment model is at the top left of the panel plate. Below it, a light green display screen shows the warning label and code, followed by the temperature label and value. An orange indicator lamp with the label ADVISORY is located near the bottom left of the panel.\", \"model_recognised\": true}, \"note\": \"Visible content at capture time only; not a live reading or a diagnosis.\"}",
+      "ms": 3495
+    }
+  ],
+  "seconds": 6.3,
+  "test_id": "T03",
+  "question": "What warning and reading are visible in this photo?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": []
+}

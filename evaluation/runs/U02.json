@@ -1,0 +1,160 @@
+{
+  "type": "answer",
+  "answer": "The NS-200 panel (PANEL-005) displays warning code **A-18** with a yellow advisory indicator, meaning the controller cannot confirm the reported cooling status [EM-04]. This does not confirm a fan failure or an overheated cabinet [EM-04].\n\n**Observation and Hand-off**\n1. Record the warning code (A-18) and document the cooling-status warning [TG-03].\n2. Independently record any other visible readings [EM-04, TG-03].\n3. Notify the NOC and request a cooling-system review [TG-03, SOP-04].\n4. State in your hand-off that this is an environmental advisory and include any missing information [SOP-04].\n\nPast findings do not establish the present cause. You cannot perform physical interventions or reset alarms; contact the NOC for approved escalation [SOP-04].",
+  "status": "revised",
+  "citations": [
+    "PANEL-005",
+    "EM-04",
+    "TG-03",
+    "SOP-04"
+  ],
+  "chunk_ids": [
+    "equipment_manual::EM-04::0",
+    "troubleshooting_guide::TG-03::0",
+    "safety_escalation_sop::SOP-06::0",
+    "equipment_manual::EM-01::0",
+    "troubleshooting_guide::TG-07::0",
+    "safety_escalation_sop::SOP-04::0"
+  ],
+  "evidence": {
+    "sections": [
+      {
+        "section_id": "EM-04",
+        "chunk_id": "equipment_manual::EM-04::0",
+        "title": "NS-200 A-18: cooling status unavailable",
+        "text": "A-18 indicates that the controller cannot confirm the reported cooling status. It does not prove that a fan has failed or that the cabinet is hot. A-17 and A-18 may occur together, but each has a distinct meaning. Record any visible readings separately from the warning code. Follow the model-specific observation checklist.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 7.074
+      },
+      {
+        "section_id": "TG-03",
+        "chunk_id": "troubleshooting_guide::TG-03::0",
+        "title": "NS-200 A-71 and A-18",
+        "text": "For A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 2.882
+      },
+      {
+        "section_id": "SOP-06",
+        "chunk_id": "safety_escalation_sop::SOP-06::0",
+        "title": "Specialist routing",
+        "text": "NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 2.233
+      },
+      {
+        "section_id": "EM-01",
+        "chunk_id": "equipment_manual::EM-01::0",
+        "title": "Equipment families and identification",
+        "text": "The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.",
+        "source": "knowledge_base/equipment_manual.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -1.211
+      },
+      {
+        "section_id": "TG-07",
+        "chunk_id": "troubleshooting_guide::TG-07::0",
+        "title": "Visual reference retrieval",
+        "text": "The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.",
+        "source": "knowledge_base/troubleshooting_guide.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": -1.472
+      },
+      {
+        "section_id": "SOP-04",
+        "chunk_id": "safety_escalation_sop::SOP-04::0",
+        "title": "Environmental advisory escalation",
+        "text": "For a confirmed environmental advisory without reported immediate danger, record the site, model, code and readable measurement. Notify the NOC and request the appropriate specialist review described in the model-specific guide. Include missing information in the handoff. An advisory threshold is not a complete hazard assessment. Do not guarantee service continuity or restoration time.",
+        "source": "knowledge_base/safety_escalation_sop.txt",
+        "revision": "1.0 | 2026-11-30",
+        "score": 3.229
+      }
+    ],
+    "incidents": [],
+    "images": [
+      {
+        "image_id": "PANEL-005",
+        "reading": {
+          "image_type": "field_panel",
+          "equipment_model": "NS-200",
+          "warning_codes": [
+            "A-18"
+          ],
+          "reading_label": "COOLING",
+          "reading_value": "UNKNOWN",
+          "indicator": "yellow ADVISORY",
+          "reported_site": "ISB-019",
+          "legible": true,
+          "layout": "The equipment model is displayed in the upper section of the panel. The warning code and reading are centered in a large green display box, with the indicator lamp and label positioned at the bottom left.",
+          "model_recognised": true
+        },
+        "category": "field_panel"
+      }
+    ],
+    "sites": [
+      {
+        "site_id": "ISB-019",
+        "region": "Islamabad",
+        "equipment_model": "NS-200",
+        "asset_id": "NS200-019",
+        "site_type": "Rooftop"
+      }
+    ],
+    "conflicts": []
+  },
+  "trace": [
+    {
+      "tool": "lookup_site",
+      "args": {
+        "site_id": "ISB-019"
+      },
+      "result": "{\"site\": {\"site_id\": \"ISB-019\", \"region\": \"Islamabad\", \"equipment_model\": \"NS-200\", \"asset_id\": \"NS200-019\", \"site_type\": \"Rooftop\"}, \"note\": \"The register records the installation; it is not live data.\"}",
+      "ms": 26
+    },
+    {
+      "tool": "analyze_panel_image",
+      "args": {
+        "image_id": "PANEL-005"
+      },
+      "result": "{\"image_id\": \"PANEL-005\", \"visible\": {\"image_type\": \"field_panel\", \"equipment_model\": \"NS-200\", \"warning_codes\": [\"A-18\"], \"reading_label\": \"COOLING\", \"reading_value\": \"UNKNOWN\", \"indicator\": \"yellow ADVISORY\", \"reported_site\": \"ISB-019\", \"legible\": true, \"layout\": \"The equipment model is displayed in the upper section of the panel. The warning code and reading are centered in a large green display box, with the indicator lamp and label positioned at the bottom left.\", \"model_recognised\": true}, \"note\": \"Visible content at capture time only; not a live reading or a diagnosis.\"}",
+      "ms": 2766
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "query": "A-18 observation checklist",
+        "warning_code": "A-18",
+        "equipment_model": "NS-200"
+      },
+      "result": "{\"results\": [{\"section_id\": \"EM-04\", \"chunk_id\": \"equipment_manual::EM-04::0\", \"title\": \"NS-200 A-18: cooling status unavailable\", \"text\": \"A-18 indicates that the controller cannot confirm the reported cooling status. It does not prove that a fan has failed or that the cabinet is hot. A-17 and A-18 may occur together, but each has a distinct meaning. Record any visible readings separately from the warning code. Follow the model-specific observation checklist.\"}, {\"section_id\": \"TG-03\", \"chunk_id\": \"troubleshooting_guide::TG-03::0\", \"title\": \"NS-200 A-71 and A-18\", \"text\": \"For A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"EM-01\", \"chunk_id\": \"equipment_manual::EM-01::0\", \"title\": \"Equipment families and identification\", \"text\": \"The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}]}",
+      "ms": 1146
+    },
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "equipment_model": "NS-200",
+        "query": "A-18 advisory escalation record and hand off to NOC",
+        "warning_code": "A-18"
+      },
+      "result": "{\"results\": [{\"section_id\": \"SOP-04\", \"chunk_id\": \"safety_escalation_sop::SOP-04::0\", \"title\": \"Environmental advisory escalation\", \"text\": \"For a confirmed environmental advisory without reported immediate danger, record the site, model, code and readable measurement. Notify the NOC and request the appropriate specialist review described in the model-specific guide. Include missing information in the handoff. An advisory threshold is not a complete hazard assessment. Do not guarantee service continuity or restoration time.\"}, {\"section_id\": \"EM-04\", \"chunk_id\": \"equipment_manual::EM-04::0\", \"title\": \"NS-200 A-18: cooling status unavailable\", \"text\": \"A-18 indicates that the controller cannot confirm the reported cooling status. It does not prove that a fan has failed or that the cabinet is hot. A-17 and A-18 may occur together, but each has a distinct meaning. Record any visible readings separately from the warning code. Follow the model-specific observation checklist.\"}, {\"section_id\": \"SOP-06\", \"chunk_id\": \"safety_escalation_sop::SOP-06::0\", \"title\": \"Specialist routing\", \"text\": \"NS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"}, {\"section_id\": \"TG-03\", \"chunk_id\": \"troubleshooting_guide::TG-03::0\", \"title\": \"NS-200 A-71 and A-18\", \"text\": \"For A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.\"}, {\"section_id\": \"TG-07\", \"chunk_id\": \"troubleshooting_guide::TG-07::0\", \"title\": \"Visual reference retrieval\", \"text\": \"The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"}]}",
+      "ms": 1238
+    },
+    {
+      "tool": "answer_check",
+      "args": {},
+      "result": "[\"Cited but never retrieved: TG-06.\"]",
+      "ms": 0
+    }
+  ],
+  "seconds": 16.1,
+  "test_id": "U02",
+  "question": "What does this display mean and what should I do next?",
+  "missing_tools": [],
+  "missing_evidence": [],
+  "uncited_expected": [
+    "SOP-06"
+  ]
+}
