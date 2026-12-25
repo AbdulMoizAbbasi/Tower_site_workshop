@@ -4,7 +4,7 @@ An AI assistant for telecom field engineers. Give it a site, a photo of an equip
 
 Built for the JazzWorld AI Associate Program, Module 8. All equipment, sites and incidents are fictional.
 
-**Links and setup: [SETUP.md](SETUP.md)**
+**Live app: https://towersiteworkshop.streamlit.app** | [Setup and links](SETUP.md)
 
 ![An investigation of warning A-17 with its sources](docs/investigation.png)
 

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **GitHub repository** | https://github.com/AbdulMoizAbbasi/Tower_site_workshop |
-| **Public app** | Not deployed yet. The link goes here once hosting is live. |
+| **Public app** | https://towersiteworkshop.streamlit.app |
 
 ## Run it locally (Windows, Python 3.10 or newer)
 
