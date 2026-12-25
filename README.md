@@ -12,7 +12,7 @@ Built for the JazzWorld AI Associate Program, Module 8. All equipment, sites and
 
 ```mermaid
 flowchart TD
-    U[Engineer: question, site, photo] --> W[Web app]
+    U[Engineer: question, site, photo] --> W[Streamlit app]
     W --> G1{Emergency?}
     G1 -- yes --> E[Fixed SOP-03 safety answer]
     G1 -- no --> A[LangChain agent + Gemini<br/>max 8 model calls, 10 tool calls]
@@ -40,7 +40,8 @@ flowchart TD
 | `app/tools.py` | Five read-only tools and the evidence record |
 | `app/guardrails.py` | Emergency rule and answer checks |
 | `app/agent.py` | Agent, prompt, limits, model fallback |
-| `app/main.py`, `static/` | API and web app |
+| `streamlit_app.py` | Streamlit interface (the deployed app) |
+| `app/main.py`, `static/` | Alternative HTML interface and API |
 | `evaluation/` | Test cases, results, full tool traces in `runs/` |
 
 ## Design decisions

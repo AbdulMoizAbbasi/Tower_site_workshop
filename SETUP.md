@@ -13,19 +13,25 @@ cd Tower_site_workshop
 py -3.10 -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 Copy-Item .env.example .env      # then put your Gemini key in .env
-.\.venv\Scripts\python -m uvicorn app.main:app --port 8000
+.\.venv\Scripts\python -m streamlit run streamlit_app.py
 ```
 
-Open http://localhost:8000. The first start downloads two small retrieval models, which can take a few minutes. Get a Gemini key from https://aistudio.google.com/apikey.
+Open http://localhost:8501. The first start downloads two small retrieval models, which can take a few minutes. Get a Gemini key from https://aistudio.google.com/apikey.
 
-## Run it with Docker
+There is also a custom HTML interface over the same agent: `.\.venv\Scripts\python -m uvicorn app.main:app --port 8000`, then open http://localhost:8000.
 
-```bash
-docker build -t tower-assistant .
-docker run -p 7860:7860 --env-file .env tower-assistant
-```
+## Deploy on Streamlit Community Cloud
 
-Open http://localhost:7860. A host needs about 1 GB of memory. Set `GOOGLE_API_KEY` as a secret on the host; never commit it.
+1. Sign in at https://share.streamlit.io with the GitHub account that owns the repository.
+2. Click **Create app**, then choose to deploy from an existing repository.
+3. Repository `AbdulMoizAbbasi/Tower_site_workshop`, branch `main`, file `streamlit_app.py`. Pick an app URL.
+4. Open **Advanced settings**, choose Python 3.12, and paste this under **Secrets** with your real key:
+
+   ```toml
+   GOOGLE_API_KEY = "your_key"
+   LLM_MODELS = "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.5-flash"
+   ```
+5. Save and deploy. The app sleeps after 12 hours without visitors; opening the link wakes it.
 
 ## Settings
 
@@ -33,7 +39,7 @@ Open http://localhost:7860. A host needs about 1 GB of memory. Set `GOOGLE_API_K
 |---|---|---|
 | `GOOGLE_API_KEY` | Yes | Gemini key for the agent and image reading |
 | `LLM_MODELS` | No | Comma-separated models, tried in order |
-| `REQUESTS_PER_MINUTE` | No | Limit per visitor, default 20 |
+| `REQUESTS_PER_MINUTE` | No | Limit per visitor in the HTML interface, default 20 |
 
 ## Tests and evaluation
 
